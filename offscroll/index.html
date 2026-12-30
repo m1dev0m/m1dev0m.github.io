@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://docs.google.com; base-uri 'none'; form-action 'none'">
 <title>OFFSCROLL: social media without endless clips</title>
 <meta name="description" content="Instagram and YouTube without Reels and Shorts, a daily limit, focus and sleep. No account, no tracking: everything stays on your phone.">
 <meta name="theme-color" content="#000000">
@@ -26,6 +26,7 @@
 <link rel="preload" href="fonts/Geologica-Medium.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="planet.css">
 <script src="planet.js" defer></script>
+<script src="notify.js" defer></script>
 </head>
 <body id="top">
 <a class="skip" href="#content">Skip to content</a>
@@ -45,7 +46,7 @@
 <h1><span>A world</span> <span>without</span> <span>the feed</span></h1>
 <div class="lead">
 <p>OFFSCROLL opens Instagram and YouTube without Reels and Shorts. Friends and messages stay.</p>
-<p class="act"><a class="pill" href="#below">Unwind it</a><span>Coming soon to Google Play<br>iPhone: no date yet<br><a href="mailto:github1maqsat@gmail.com?subject=OFFSCROLL%3A%20tell%20me%20when%20it%E2%80%99s%20out&amp;body=Hello!%20Please%20write%20to%20me%20when%20OFFSCROLL%20is%20out.%20My%20phone%20(Android%20or%20iPhone)%3A%20">Tell me when it’s out</a></span></p>
+<p class="act"><a class="pill" href="#below">Unwind it</a><span>Coming soon to Google Play<br>iPhone: no date yet<br><a href="mailto:github1maqsat@gmail.com?subject=OFFSCROLL%3A%20tell%20me%20when%20it%E2%80%99s%20out&amp;body=Hello!%20Please%20write%20to%20me%20when%20OFFSCROLL%20is%20out.%20My%20phone%20(Android%20or%20iPhone)%3A%20" data-ask>Tell me when it’s out</a></span></p>
 </div>
 <picture class="still">
 <source media="(max-width: 899px)" srcset="img/still-tall.webp" width="780" height="860">
@@ -187,8 +188,8 @@
 <h2><span>Nothing left to scroll.</span>
 <span>The world is waiting.</span></h2>
 <p>Coming soon to Google Play</p>
-<p><a class="pill" href="mailto:github1maqsat@gmail.com?subject=OFFSCROLL%3A%20tell%20me%20when%20it%E2%80%99s%20out&amp;body=Hello!%20Please%20write%20to%20me%20when%20OFFSCROLL%20is%20out.%20My%20phone%20(Android%20or%20iPhone)%3A%20">Tell me when it’s out</a></p>
-<p class="note">This opens an email in your mail app.</p>
+<p><a class="pill" href="mailto:github1maqsat@gmail.com?subject=OFFSCROLL%3A%20tell%20me%20when%20it%E2%80%99s%20out&amp;body=Hello!%20Please%20write%20to%20me%20when%20OFFSCROLL%20is%20out.%20My%20phone%20(Android%20or%20iPhone)%3A%20" data-ask>Tell me when it’s out</a></p>
+<p class="note">And get 50% off your first month of Pro.</p>
 </div>
 <div class="foot">
 <div class="links">
@@ -199,5 +200,27 @@
 <p class="legal">OFFSCROLL is an independent app. It is not affiliated with or endorsed by Meta, Google or Snap Inc. Instagram, YouTube and Snapchat are trademarks of their owners. Developer: Мақсат Тоқтар.</p>
 </div>
 </footer>
+
+<dialog class="ask" aria-labelledby="ask-title">
+<div class="sheet">
+<button class="shut" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+<form data-to="https://docs.google.com/forms/d/e/1FAIpQLSc3btPu_0RyGP9SpjWnmpm3U_r3BCXuYwAOC69lcQx61Y4JIg/formResponse" data-name="entry.71094562" data-email="entry.1181252257">
+<p class="half" aria-hidden="true">−50%</p>
+<h2 id="ask-title">Off your first month of Pro</h2>
+<p>Leave your name and email. When OFFSCROLL comes out on Google Play, we’ll write to you with the discount: the first month for 695 ₸ instead of 1,390 ₸. After that it is 1,390 ₸ a month until you cancel.</p>
+<label for="ask-name">Name</label>
+<input id="ask-name" name="name" type="text" required maxlength="80" autocomplete="given-name">
+<label for="ask-email">Email</label>
+<input id="ask-email" name="email" type="email" required maxlength="254" autocomplete="email" autocapitalize="none" spellcheck="false" placeholder="name@example.com">
+<button class="pill" type="submit">Get the discount</button>
+<p class="failed" role="alert" hidden>It wasn’t sent. Try again or write to us: <a href="mailto:github1maqsat@gmail.com">github1maqsat@gmail.com</a></p>
+<p class="fine">We’ll only write about the release and the discount. Your name and address are kept in our Google Form. <a href="privacy/#en-site">More about it</a></p>
+</form>
+<div class="done" tabindex="-1" hidden>
+<h2>Done</h2>
+<p>When the app is out, we’ll write to <b></b></p>
+</div>
+</div>
+</dialog>
 </body>
 </html>
