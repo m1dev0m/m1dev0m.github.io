@@ -808,16 +808,18 @@ details p {
 .shut svg {
   width: 22px;
 }
-.half {
-  color: var(--sage);
-  font: 500 clamp(4.5rem, 21vw, 6.5rem)/0.9 var(--display);
-  letter-spacing: -0.055em;
-}
 .ask h2 {
-  margin-top: 12px;
   font-size: 1.625rem;
   line-height: 1.12;
   letter-spacing: -0.02em;
+}
+.ask h2 span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--sage);
+  font-size: clamp(4.5rem, 21vw, 6.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.055em;
 }
 .ask h2 + p {
   margin-top: 12px;
@@ -869,6 +871,9 @@ details p {
 .failed,
 .ask .fine {
   margin-top: 16px;
+}
+.ask .fine + .fine {
+  margin-top: 8px;
 }
 .ask .fine {
   color: #595959;
