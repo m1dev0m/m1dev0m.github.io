@@ -586,7 +586,17 @@ html:not(.go) .stop > .phone {
 }
 .plus .sum small {
   display: block;
-  margin-top: 14px;
+  max-width: 11em;
+  margin: 14px auto 0;
+  line-height: 1.25;
+  white-space: normal;
+  text-wrap: balance;
+}
+.was {
+  font-size: 1.125rem;
+}
+.was s {
+  margin-right: 6px;
 }
 .price > div > p,
 .price ul {
@@ -627,11 +637,12 @@ html:not(.go) .stop > .phone {
   }
   /* Both stand on one line, the smaller one hangs in the middle of its height. */
   .price .body {
+    max-width: 46vw;
     margin-block: auto 32px;
   }
   .price > div {
     display: grid;
-    grid-template-rows: min(560px, 46vw) auto auto;
+    grid-template-rows: min(592px, 46vw + 32px) auto auto;
     justify-items: start;
   }
 }
